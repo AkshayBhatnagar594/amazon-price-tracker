@@ -1,13 +1,13 @@
 {
   "https://www.amazon.com/clp/B0D9M1WP59": {
-    "last_checked": "2026-12-08T09:33:56.443775+00:00",
+    "last_checked": "2026-12-08T21:41:43.956447+00:00",
     "name": "Amazon item",
     "price": 89.99
   },
   "https://www.amazon.com/clp/B0FZCQDP42": {
-    "last_checked": "2026-12-08T09:33:56.443775+00:00",
+    "last_checked": "2026-12-08T21:41:43.956447+00:00",
     "name": "Amazon item",
-    "price": 80.74
+    "price": 79.99
   },
   "https://www.amazon.com/dp/B01AB21E4M": {
     "last_checked": "2026-12-02T22:37:32.208973+00:00",
@@ -15,7 +15,7 @@
     "price": 18.99
   },
   "https://www.amazon.com/dp/B01EZV35QU": {
-    "last_checked": "2026-12-05T19:47:47.454215+00:00",
+    "last_checked": "2026-12-08T21:41:43.956447+00:00",
     "name": "Kasa Smart Light Switch, Single Pole, Need Neutral Wire, HS200",
     "price": 15.99
   },
@@ -70,7 +70,7 @@
     "price": 179.99
   },
   "https://www.amazon.com/dp/B0BHSZN2JV": {
-    "last_checked": "2026-12-07T09:21:43.539769+00:00",
+    "last_checked": "2026-12-08T21:41:43.956447+00:00",
     "name": "Modern Crystal Chandeliers for Dining Room,8 Light Black and Gold Linear Dining Room Light Fixture Adjustable Height Hanging Ceiling Light for Kitchen Island Over Table Living Room",
     "price": 162.99
   },
@@ -110,14 +110,14 @@
     "price": 39.99
   },
   "https://www.amazon.com/dp/B0DNYLXQJH": {
-    "last_checked": "2026-12-08T09:33:56.443775+00:00",
+    "last_checked": "2026-12-08T21:41:43.956447+00:00",
     "name": "Motorized Blinds No Drill Automatic Blinds for Windows Cordless Roller Shades Electric Blinds with Remote Control Smart Blinds (Grey, 34.5 x 72)",
-    "price": 89.6
+    "price": 89.5
   },
   "https://www.amazon.com/dp/B0F6CSCSBL": {
-    "last_checked": "2026-12-07T00:52:54.933088+00:00",
+    "last_checked": "2026-12-08T21:41:43.956447+00:00",
     "name": "UGREEN NAS DH4300 Plus 4-Bay Home Media Server-Stream, Back up &Share Files",
-    "price": 399.99
+    "price": 373.99
   },
   "https://www.amazon.com/dp/B0FNWHSPXF": {
     "last_checked": "2026-12-06T09:48:02.792185+00:00",
