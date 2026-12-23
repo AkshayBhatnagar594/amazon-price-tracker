@@ -1,11 +1,11 @@
 {
   "https://www.amazon.com/clp/B0D9M1WP59": {
-    "last_checked": "2026-12-22T20:09:12.420713+00:00",
+    "last_checked": "2026-12-23T06:56:12.101362+00:00",
     "name": "Amazon item",
     "price": 89.99
   },
   "https://www.amazon.com/clp/B0FZCQDP42": {
-    "last_checked": "2026-12-22T20:09:12.420713+00:00",
+    "last_checked": "2026-12-23T06:56:12.101362+00:00",
     "name": "Amazon item",
     "price": 79.99
   },
@@ -90,7 +90,7 @@
     "price": 9.99
   },
   "https://www.amazon.com/dp/B0CYZFHWMY/": {
-    "last_checked": "2026-12-16T02:45:46.927953+00:00",
+    "last_checked": "2026-12-23T06:56:12.101362+00:00",
     "name": "Modern Kitchen Island Pendant Light, Rectangle Dimmable LED Chandelier, 3 Layer Adjustable Ceiling Light Fixture for Dining Room, Living Room, Bedroom, 3000K-6500K, Black Foyer Hanging Light",
     "price": 79.99
   },
@@ -130,8 +130,8 @@
     "price": 169.99
   },
   "https://www.amazon.com/dp/B0GRY5PG1Z": {
-    "last_checked": "2026-12-18T22:36:07.710733+00:00",
-    "name": "hykolity 13 inch Flush Mount LED Ceiling Light Fixture,1300LM,5CCT",
-    "price": 29.89
+    "last_checked": "2026-12-23T06:56:12.101362+00:00",
+    "name": "hykolity 16 inch Dimmable LED Flush Mount Ceiling Light Fixture,36W,2200LM",
+    "price": 99.99
   }
 }
