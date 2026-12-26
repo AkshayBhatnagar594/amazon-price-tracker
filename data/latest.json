@@ -1,11 +1,11 @@
 {
   "https://www.amazon.com/clp/B0D9M1WP59": {
-    "last_checked": "2026-12-26T08:28:30.581918+00:00",
+    "last_checked": "2026-12-26T15:29:14.869076+00:00",
     "name": "Amazon item",
     "price": 89.99
   },
   "https://www.amazon.com/clp/B0FZCQDP42": {
-    "last_checked": "2026-12-26T08:28:30.581918+00:00",
+    "last_checked": "2026-12-26T15:29:14.869076+00:00",
     "name": "Amazon item",
     "price": 79.99
   },
@@ -20,9 +20,9 @@
     "price": 14.39
   },
   "https://www.amazon.com/dp/B01MXC366M": {
-    "last_checked": "2026-12-21T23:24:37.132020+00:00",
+    "last_checked": "2026-12-26T15:29:14.869076+00:00",
     "name": "Google Nest Programmable Learning Thermostat with Temperature Sensor, 3rd Generation, White",
-    "price": 169.99
+    "price": 299.0
   },
   "https://www.amazon.com/dp/B073VJPM4Z/": {
     "last_checked": "2026-12-21T23:24:37.132020+00:00",
@@ -35,7 +35,7 @@
     "price": 15.39
   },
   "https://www.amazon.com/dp/B07K74GWX5": {
-    "last_checked": "2026-12-19T21:50:15.253972+00:00",
+    "last_checked": "2026-12-26T15:29:14.869076+00:00",
     "name": "REOLINK RLC-810A PoE Security Camera, 4K Wired Outdoor Surveillance",
     "price": 99.99
   },
@@ -70,7 +70,7 @@
     "price": 129.99
   },
   "https://www.amazon.com/dp/B0BHSZN2JV": {
-    "last_checked": "2026-12-22T13:22:41.607878+00:00",
+    "last_checked": "2026-12-26T15:29:14.869076+00:00",
     "name": "Modern Crystal Chandeliers for Dining Room,8 Light Black and Gold Linear Dining Room Light Fixture Adjustable Height Hanging Ceiling Light for Kitchen Island Over Table Living Room",
     "price": 154.84
   },
@@ -110,7 +110,7 @@
     "price": 39.99
   },
   "https://www.amazon.com/dp/B0DNYLXQJH": {
-    "last_checked": "2026-12-26T01:59:37.419881+00:00",
+    "last_checked": "2026-12-26T15:29:14.869076+00:00",
     "name": "Motorized Blinds No Drill Automatic Blinds for Windows Cordless Roller Shades Electric Blinds with Remote Control Smart Blinds (Grey, 34.5 x 72)",
     "price": 79.99
   },
@@ -130,7 +130,7 @@
     "price": 169.99
   },
   "https://www.amazon.com/dp/B0GRY5PG1Z": {
-    "last_checked": "2026-12-25T09:48:54.104221+00:00",
+    "last_checked": "2026-12-26T15:29:14.869076+00:00",
     "name": "hykolity 16 inch Dimmable LED Flush Mount Ceiling Light Fixture,36W,2200LM",
     "price": 99.99
   }
