@@ -73,10 +73,10 @@
       "url": "https://www.amazon.com/dp/B0BCR7M9KX"
     },
     {
-      "detail": "",
-      "name": "Google Nest Programmable Learning Thermostat with Temperature Sensor, 3rd Generation, White",
-      "price": 299.0,
-      "status": "ok",
+      "detail": "page title: Amazon.com | body snippet: Amazon.com Click the button below to continue shopping Continue shopping Conditions of Use Privacy Policy \u00a9 1996-2025, Amazon.com, Inc. or its affiliates",
+      "name": "Nest T3017US Nest Learning Thermostat - 3rd Generation",
+      "price": null,
+      "status": "no_price_found",
       "type": "product",
       "url": "https://www.amazon.com/dp/B01MXC366M"
     },
@@ -99,7 +99,7 @@
     {
       "detail": "",
       "name": "Amazon item",
-      "price": 79.99,
+      "price": 84.99,
       "status": "ok",
       "type": "product",
       "url": "https://www.amazon.com/clp/B0FZCQDP42"
@@ -217,5 +217,5 @@
       "url": "https://www.amazon.com/dp/B01AB21E4M"
     }
   ],
-  "timestamp": "2026-12-26T23:20:15.798173+00:00"
+  "timestamp": "2026-12-27T11:00:16.150703+00:00"
 }
